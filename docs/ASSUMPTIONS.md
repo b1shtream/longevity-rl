@@ -1,8 +1,9 @@
 # Assumptions
 
-Every number in this simulator is an assumed default. None is fitted to data. The ones that
-drive the results are listed here so that each can be challenged, replaced by a measured value,
-or randomized. Anything not listed is in the source.
+Every number in this simulator is an assumed default, except the 6 proteomic clock targets of the optional
+calibrated noise profile at the end of this file, which are estimated from published aggregate
+statistics. The ones that drive the results are listed here so that each can be challenged,
+replaced by a measured value, or randomized. Anything not listed is in the source.
 
 ## People (biology.py)
 
